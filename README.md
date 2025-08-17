@@ -1,5 +1,5 @@
 # Gestionnaire_Comptes_Bancaire
-Un mini-projet en langage **C** qui simule une petite banque.   Il permet de gérer des comptes bancaires avec des opérations simples (dépôt, retrait, recherche, affichage, sauvegarde).  
+Un mini-projet en langage C qui simule une petite banque.   Il permet de gérer des comptes bancaires avec des opérations simples (dépôt, retrait, recherche, affichage, sauvegarde).  
 🚀 Fonctionnalités
 - ✅ Créer des comptes bancaires
   
@@ -8,7 +8,7 @@ Un mini-projet en langage **C** qui simule une petite banque.   Il permet de gé
 - ✅ Déposer de l’argent sur un compte
   
 - ✅ Retirer de l’argent d’un compte
-- 
+  
 - ✅ Afficher les informations d’un compte
   
 - ✅ Afficher tous les comptes existants
