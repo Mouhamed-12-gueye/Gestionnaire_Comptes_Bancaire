@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1755436352 source:c:\users\user\documents\algorithme\projets\comptes_bancaires\main.c
+	"Banque.h"
+
+1755436612 source:c:\users\user\documents\algorithme\projets\comptes_bancaires\banque.c
+	"Banque.h"
+
+1755395882 c:\users\user\documents\algorithme\projets\comptes_bancaires\banque.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdbool.h>
+
