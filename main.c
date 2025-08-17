@@ -26,7 +26,9 @@ int main() {
              scanf("%s", &prenom);
              printf("\nSolde de depart: ");
              scanf("%u", &solde);
-             Liste C=creation(ID, &nom, &prenom, solde);
+              Compte* nouveau = creation(ID, nom, prenom, solde);
+            nouveau->suivant = C;
+            C = nouveau;
              sauvegarder(C, "BANQUE.txt");
             break;
         case 2:
